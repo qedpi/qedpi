@@ -9,3 +9,5 @@
 | `profile-card.svg` | A profile card with a portrait and the page's language donut | Describes the page, but it is too fine at panel size and doesn't say whose it is |
 
 Checked against the panel's backgrounds (`#24282a`, `#2f3a40`) and white.
+
+`pi-tombstone-bare.svg` is the chosen icon without its plate (`mono_icon:`), for surfaces that draw it on a color, such as the Agents tab's robots.
