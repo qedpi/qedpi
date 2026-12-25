@@ -1,0 +1,6 @@
+# The complete pre-push gate, run on the PC's WSL when a Mac pushes in low power mode (nomos
+# bin/python/pc_gate.py): lychee on README.md's links, as on the Mac.
+keys = false
+timeout = "10m"
+setup = []
+run = "uvx pre-commit run --hook-stage pre-push --from-ref origin/main --to-ref HEAD"
